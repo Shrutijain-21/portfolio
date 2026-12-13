@@ -145,17 +145,17 @@ const designs = [
 const experience = [
   {
     role: 'Open Source Contributor',
-    org: 'CircuitVerse, Backstage, KubeStellar, Meshery & others',
+    org: 'C2SI ImageLab, KubeStellar & CircuitVerse',
     kind: 'volunteer',
     location: 'Remote',
     start: '2025',
     end: 'Present',
-    summary: '29 pull requests opened across major open-source projects, 13 merged.',
+    summary: '20 pull requests merged across major open-source projects.',
     points: [
-      'KubeStellar Console — six merged PRs, mostly Vitest coverage for hooks and pure helpers, plus null-guard and dialog fixes',
+      'KubeStellar Console — seven merged PRs, mostly Vitest coverage for hooks and pure helpers, plus null-guard and dialog fixes',
       'CircuitVerse — merged a feature-flag removal and a setInterval cleanup fix; currently working through a multi-part Commontator removal (native Comment and CommentThread models plus their policies)',
-      'Backstage — merged a documentation link fix; open PRs on catalog-client request handling and search-react empty states',
-      'Also contributing to Jaeger UI, Headlamp, Kmesh and Meshery — test coverage, performance and docs fixes',
+      'ImageLab (C2SI) — 11 merged PRs: a Gamma Correction operator end to end, pytest coverage for the Prewitt and Gabor operators, and pipeline error-handling fixes',
+      'Also contributing to Jaeger UI, Headlamp and Kmesh — test coverage, performance and docs fixes',
     ],
     order: 1,
   },

@@ -18,7 +18,7 @@ export const profile = {
     { label: 'Email', url: 'mailto:jainshruti1021@gmail.com', handle: 'jainshruti1021@gmail.com' },
   ],
   facts: [
-    '13 merged pull requests across major open-source projects',
+    '20 merged pull requests across major open-source projects',
     'Currently untangling Commontator out of CircuitVerse',
     'Design the interface in Figma before writing the component',
   ],
