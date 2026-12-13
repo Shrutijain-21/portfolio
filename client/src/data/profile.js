@@ -9,7 +9,7 @@ export const profile = {
   resumeUrl: '/resume.pdf',
   bio: [
     'I build full-stack products end to end — React on the front, Node and MongoDB behind it, and whatever the problem actually needs in between: WebSockets when it has to be instant, a scoring engine when a number is more useful than a list.',
-    'The other half of my time goes to open source. I have opened 29 pull requests across projects like CircuitVerse, Backstage, KubeStellar and Meshery, and 13 of them are merged — mostly test coverage, cleanup and the unglamorous fixes that keep a large codebase honest.',
+    'The other half of my time goes to open source. I have 20 merged pull requests across ImageLab, KubeStellar and CircuitVerse — mostly test coverage, cleanup and the unglamorous fixes that keep a large codebase honest.',
   ],
   socials: [
     { label: 'GitHub', url: 'https://github.com/Shrutijain-21', handle: '@Shrutijain-21' },
