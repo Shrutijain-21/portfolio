@@ -12,7 +12,7 @@ export const profile = {
     'The other half of my time goes to open source. I have opened 29 pull requests across projects like CircuitVerse, Backstage, KubeStellar and Meshery, and 13 of them are merged — mostly test coverage, cleanup and the unglamorous fixes that keep a large codebase honest.',
   ],
   socials: [
-    { label: 'GitHub', url: 'https://github.com/Shruti2110-coder', handle: '@Shruti2110-coder' },
+    { label: 'GitHub', url: 'https://github.com/Shrutijain-21', handle: '@Shrutijain-21' },
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/shruti-jain-248b58313/', handle: '/in/shruti-jain' },
     { label: 'X', url: 'https://x.com/ShrutiJain75446', handle: '@ShrutiJain75446' },
     { label: 'Email', url: 'mailto:jainshruti1021@gmail.com', handle: 'jainshruti1021@gmail.com' },
